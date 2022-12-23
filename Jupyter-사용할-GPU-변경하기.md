@@ -12,6 +12,7 @@
 
 1.from tensorflow.python.client import device_lib 
   device_lib.list_local_devices()                 //코드로 사용 가능 GPU를 확인할수있엇으며, 
+
 2.with tf.device('/device:GPU:1'):                //코드로 1번 GPU를 강제 사용하도록 지정하여 코드작동이 원활히 되도록 하였습니다. 
                                                     결과로 GPU 1번의 램 전체가 24564MB이나 사용량이 22721MB인 것을 알게되었고,
                                                     추후 GPU 사용 시 문제가 생기면 램을 꼭 확인해보기로 하였습니다.
