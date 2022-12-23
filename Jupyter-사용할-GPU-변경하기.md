@@ -1,9 +1,13 @@
 
 ![화면 캡처 2022-12-23 170535](https://user-images.githubusercontent.com/121005932/209297580-b095e677-afff-4b62-9d24-8f33febebee9.png)
 케라스,텐서플로 등등을 임포트하고 위의 코드를 실행하였는데 커널이 돌아가기만하고 결과가 나오지 않았습니다.
+
 이에 대한 원인은 GPU랭 점유 문제일것으로 파악되니 우섭님이 GPU램을 확인해보라고 하셨습니다.
 
+
+
 터미널을 켜서 nvidia-smi로 현재 GPU 사용량을 확인할 수 있엇습니다. 
+
 서버에 GPU가 0,1,2,3번이 있엇는데 0번 GPU 램 사용량이 꽉찬 상태라 결과가 나오지 않는것이였습니다.
 
 1.from tensorflow.python.client import device_lib 
