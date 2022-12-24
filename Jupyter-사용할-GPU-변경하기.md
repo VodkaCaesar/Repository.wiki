@@ -1,9 +1,8 @@
 # 문제
-![image](https://user-images.githubusercontent.com/121012311/209417749-937ad59d-8ee6-4788-b86a-daea57a1a945.png)
+
+![image](https://user-images.githubusercontent.com/121012311/209417921-cfd0d12f-4c95-4f0e-8803-5bffd430788e.png)
 
 케라스, 텐서플로 등등 필요 라이브러리들을 import 한 뒤 saved_model 에 사전에 학습된 모델을 로드하려고 할 시, 해당셀이 실행중에서 완료로 넘어가지 않음
-
-
 
 
 
