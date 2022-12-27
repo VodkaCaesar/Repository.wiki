@@ -1,9 +1,12 @@
 # 문제
 
 ![캡처](https://user-images.githubusercontent.com/121005932/209701712-60f9533a-183c-424f-8e79-65422f00d32e.PNG)
-
-
 ![image](https://user-images.githubusercontent.com/121005932/209699046-d4c157f8-a617-4b33-93b3-bab357f4938a.png)
 
+XYZ좌표와 클래스를 합쳐서 표기해야함
 
-XYZ좌표와 클래스를 다 합쳐서 표기해야함
+# 해결방법
+
+![캡처3](https://user-images.githubusercontent.com/121005932/209701888-6cfd1d76-fbf1-41ae-8875-858cd420d01c.PNG)
+![캡처2](https://user-images.githubusercontent.com/121005932/209701897-98288ce8-ec80-4df2-a63f-68ebf46d7eeb.PNG)
+
